@@ -1,5 +1,14 @@
 # Palomar 2026 discovery exploration
 
+**Line-ratio histories (November 11):** [six-source report](outputs/line_ratio_history/REPORT.md) ·
+[plot atlas](outputs/line_ratio_history/line_ratio_histories.pdf) ·
+[rebuilding script](line_ratio_history.py).
+This separate available-data pass fits 16 spectra, measuring broad and narrow
+Hα/[N II] and Hα/Hβ, broad Hα/[S II], and broad Hβ/[O III]. It uses three model
+families and an alternate-standard stress test. It does not replace the full-sample
+analysis or establish formal variability significance; the full archive cache
+and prior fit outputs are absent from this checkout.
+
 **Current work: [Palomar paper pilot, executed notebook 07](notebooks/07_palomar_paper_fits_and_results.ipynb) · [read in a browser](outputs/html/07_palomar_paper_fits_and_results.html) · [paper plan](PALOMAR_PAPER.md).**
 
 The Palomar-only pilot adds 15 sources, 43 selected epochs (42 fitted), three
