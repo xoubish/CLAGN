@@ -21,8 +21,8 @@ def main():
     out.mkdir(parents=True, exist_ok=True)
     result_path = HERE/'outputs/notebook_execution.json'
     results = json.loads(result_path.read_text()) if result_path.exists() and sys.argv[1:] else []
-    for path in sorted((HERE/'notebooks').glob('0[0-7]_*.ipynb')):
-        if sys.argv[1:] and path.name[:2] not in sys.argv[1:]:
+    for path in sorted((HERE/'notebooks').glob('*.ipynb')):
+        if sys.argv[1:] and path.name[:2] not in sys.argv[1:] and path.name not in sys.argv[1:]:
             continue
         start = time.monotonic()
         print('Executing '+path.name, flush=True)
@@ -36,6 +36,7 @@ def main():
         body = body.replace('../outputs/', '../').replace('../../../reference/', '../../../../reference/').replace('../../../observing/', '../../../../observing/').replace('../../../jwst_proposal/', '../../../../jwst_proposal/')
         body = re.sub(r'href="(0[0-7]_[^"]+)\.ipynb"',r'href="\1.html"',body)
         body = body.replace('href="../PALOMAR_PAPER.md"','href="../../PALOMAR_PAPER.md"')
+        body = re.sub(r'href="\.\./([A-Z][^"/]+\.md)"',r'href="../../\1"',body)
         (out/f'{path.stem}.html').write_text(body)
         rows = [c for c in book.cells if c.cell_type == 'code']
         results = [r for r in results if r['notebook'] != path.name]

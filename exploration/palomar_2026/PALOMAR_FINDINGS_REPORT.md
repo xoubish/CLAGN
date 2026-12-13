@@ -1,5 +1,7 @@
 # Palomar 200-inch (NGPS) 2026 Campaign: Full-Sample Scientific Findings Report
 
+> **Superseded scientific interpretation (2026-11-08).** The [independent reassessment](REASSESSMENT_20261108.md) identifies incorrect counts/aliases, a repeat-epoch selection bug, unsupported physical/classification claims, and mischaracterized controls. This historical report is preserved for traceability; do not use its discovery, accretion-mechanism, or selection-validation verdicts as established results.
+
 **Campaign Scope:** 2.5 Nights on the Palomar Hale 200-inch Next Generation Palomar Spectrograph (NGPS; 2026 Sep 23, Oct 26, Oct 27)  
 **Sample Size:** 96 Unique Non-Collaborator Targets | 109 New Palomar Spectra | 253 Archival SDSS + DESI Spectra (**362 Total Spectral Epochs**)  
 **Primary Pipelines:** [`full_sample_fits.py`](full_sample_fits.py) (Step 1) & [`deep_dive_leads.py`](deep_dive_leads.py) (Step 2)

@@ -1,4 +1,8 @@
-"""Create reviewable notebooks. Generated/executed copies stay local and ignored."""
+"""Legacy notebook builder; current reviews use build_evolution_notebooks.py.
+
+Running this historical builder recreates superseded notebooks in the active
+folder. Use only for deliberate reconstruction of the old analysis.
+"""
 from pathlib import Path
 import sys
 import nbformat as nb

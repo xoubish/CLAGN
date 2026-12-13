@@ -1,12 +1,14 @@
 # Palomar paper: full-sample decomposition, A/B/C/D selection experiment, and joint physical transitions
 
+> **Scientific interpretation superseded on 2026-11-08.** Read the [independent reassessment and revised science direction](REASSESSMENT_20261108.md) first. It corrects the sample counts and written source identities, identifies the latest-visit sorting bug, and explains why the discovery, physical-mechanism and unbiased-control claims below are not established. This version is retained as a historical record.
+
 The active project is **multi-epoch broad-line evolution and a full-sample test of the
 pre-run manifold selection** across all 96 unique non-collaborator AGN systems (362 spectral epochs:
 109 new Palomar NGPS spectra + 253 archival SDSS/DESI spectra) in the
 2026 Palomar 200-inch (NGPS) campaign (excluding the 3 `H*` collaborator targets). Dust physics waits for JWST.
 
-In addition to the locked 15-source pilot ([executed notebook 07](notebooks/07_palomar_paper_fits_and_results.ipynb),
-[HTML](outputs/html/07_palomar_paper_fits_and_results.html), [protocol notebook 06](notebooks/06_palomar_paper_protocol_and_pilot.ipynb),
+In addition to the locked 15-source pilot ([retired notebooks 06/07 in ZIP backup](outputs/retired_notebooks_20261108.zip),
+[historical notebook 07 HTML](outputs/html/07_palomar_paper_fits_and_results.html),
 and [15-source pilot fit atlas](outputs/palomar_paper/pilot_fit_atlas.pdf)), the repository now includes:
 - **Step 1 (Full-Sample Spectral Decomposition & A/B/C/D Selection Experiment):**
   [`full_sample_fits.py`](full_sample_fits.py), with full catalogs in [`outputs/full_sample/`](outputs/full_sample/)

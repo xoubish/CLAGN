@@ -1,4 +1,8 @@
-"""Build only the two Palomar paper pilot notebooks (06 and 07)."""
+"""Legacy builder for retired pilot notebooks 06/07.
+
+Current reviews use build_evolution_notebooks.py. Running this recreates the
+superseded pilot notebooks; use only for deliberate historical reconstruction.
+"""
 from pathlib import Path
 import nbformat as nbf
 

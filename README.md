@@ -1,5 +1,15 @@
 # Palomar CLAGN observing project
 
+**12 November WISE analysis:** [interactive view of the Palomar sample on the frozen manifold](exploration/palomar_2026/outputs/manifold_review_20261112/manifold_explorer.html) · [executed notebook 07](exploration/palomar_2026/notebooks/07_wise_manifold_and_spectra.ipynb) · [findings and limits](exploration/palomar_2026/MANIFOLD_REVIEW_20261112.md). All 95 accounted for; 93 mapped. WISE-history structure persists after redshift adjustment; no corrected spectral association is established yet.
+
+**Start here:** [full-sample, full-spectrum review notebooks](exploration/palomar_2026/README.md) · [browser index](exploration/palomar_2026/outputs/html/index.html) · [all 95 sources and 41 diagnostic windows](exploration/palomar_2026/FULL_SPECTRUM_REVIEW_20261108.md).
+
+**Current paper scope:** [all 95 eligible sources, including JWST targets, with different subsets answering linked evolution questions](exploration/palomar_2026/PAPER_BLUEPRINT_20261108.md) · [sample membership notebook](exploration/palomar_2026/notebooks/06_full_sample_paper_framework.ipynb) · [HTML](exploration/palomar_2026/outputs/html/06_full_sample_paper_framework.html). The [13 matched-state candidates](exploration/palomar_2026/RETURN_STATE_CENSUS_20261108.md) form one sub-analysis within the full paper.
+
+**New evolution analysis:** [six-source findings and next steps](exploration/palomar_2026/EVOLUTION_ATLAS_20261108.md) · [24-page atlas of 64 spectral epochs](exploration/palomar_2026/outputs/evolution_atlas_20261108/six_source_evolution_atlas.pdf) · [browser gallery](exploration/palomar_2026/outputs/evolution_atlas_20261108/index.html).
+
+**Latest science review:** [8 November reassessment of all 95 non-H/Z sources, with main/JWST priorities](exploration/palomar_2026/REASSESSMENT_20261108.md).
+
 **Post-observing science exploration:** [executed notebooks, the 99-source atlas, and the discovery work plan](exploration/palomar_2026/README.md).
 
 **Current JWST proposal for Overleaf: [jwst_proposal/proposal.tex](jwst_proposal/proposal.tex).**
