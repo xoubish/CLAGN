@@ -2,7 +2,7 @@
 
 **The observed sample has strong WISE-history and redshift structure. We do not yet detect a secure association with current line strength or dated spectral changes.** This is an exploratory analysis of the selected follow-up sample, not a population incidence measurement or a final calibrated spectral result.
 
-Start with the [interactive explorer](outputs/manifold_review_20261112/manifold_explorer.html), [executed notebook 07](notebooks/07_wise_manifold_and_spectra.ipynb), or its [HTML version](outputs/html/07_wise_manifold_and_spectra.html). All artifacts remain local. The explorer embeds Plotly, works offline, and links every source to its existing full spectral history. Gray outlined objects lack the selected measurement; they are not zero measurements.
+Start with the [interactive explorer](outputs/manifold_review_20261112/manifold_explorer.html), [executed notebook 07](notebooks/reference/07_wise_manifold_and_spectra.ipynb), or its [HTML version](outputs/html/07_wise_manifold_and_spectra.html). All artifacts remain local. The explorer embeds Plotly, works offline, and links every source to its existing full spectral history. Gray outlined objects lack the selected measurement; they are not zero measurements.
 
 ## All 95 accounted for
 

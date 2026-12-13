@@ -1,50 +1,70 @@
-# Palomar: full-sample spectral review
+# Palomar — questions, plots, and discussion
 
-**Start with all 95 eligible sources, all 361 retained epochs, and the full spectra.** H/George and Z/Zafar are excluded. The 72 main and 23 JWST sources are tagged separately. The six-source atlas and two detailed fitting cases are supporting analyses, not the science-sample boundary.
+**Start with the seven notebooks below.** Each asks one scientific question, shows the plots from our discussion, explains what the evidence supports, and ends with a place for your notes. Current discussion snapshot: **12 December 2026**.
 
-**Current paper scope: all 95 eligible objects, including all 23 JWST-proposal targets.** The [paper blueprint](PAPER_BLUEPRINT_20261108.md) links archival-to-Palomar changes, differential line response, temporal evolution and repeatability using overlapping question-specific subsets. Start with notebook 06 for the sample structure. The [13 matched-state candidates](RETURN_STATE_CENSUS_20261108.md) are included as one sub-analysis, not the full paper sample; notebook 04 retains their detailed screen.
-
-| Read in this order | Executed notebook | Browser version |
+| Question | Notebook | Read in a browser |
 |---|---|---|
-| 07 — WISE manifold and spectral evolution | [All 95, redshift, WISE history, current lines and archival changes](notebooks/07_wise_manifold_and_spectra.ipynb) | [HTML](outputs/html/07_wise_manifold_and_spectra.html) · [Interactive map](outputs/manifold_review_20261112/manifold_explorer.html) |
-| 06 — Full paper sample and questions | [All 95 objects, membership definitions and overlaps](notebooks/06_full_sample_paper_framework.ipynb) | [HTML](outputs/html/06_full_sample_paper_framework.html) |
-| 05 — P1823 evolution story | [Brightening, line-response hypothesis and all 25 dated epochs](notebooks/05_P1823_evolution_story.ipynb) | [HTML](outputs/html/05_P1823_evolution_story.html) |
-| 04 — Repeat-state candidate census | [All-source selection, sensitivities and candidate light curves](notebooks/04_return_state_candidates.ipynb) | [HTML](outputs/html/04_return_state_candidates.html) |
-| 00 — Any source, full spectrum | [All epochs, feature coverage, every accessible feature history and cutout](notebooks/00_evolution_overview.ipynb) | [HTML](outputs/html/00_evolution_overview.html) |
-| 03 — All sources, all features | [Coverage matrix, feature comparisons and review queue](notebooks/03_all_sources_all_features.ipynb) | [HTML](outputs/html/03_all_sources_all_features.html) |
-| 01 — P8205 case study | [UV templates and differential evolution](notebooks/01_P8205_differential_evolution.ipynb) | [HTML](outputs/html/01_P8205_differential_evolution.html) |
-| 02 — P12889 case study | [Competing Hα solutions](notebooks/02_P12889_halpha_degeneracy.ipynb) | [HTML](outputs/html/02_P12889_halpha_degeneracy.html) |
+| **1. What did we observe?** Sample counts, three nights, and repeat spectra | [Sample and repeat coverage](notebooks/01_what_did_we_observe.ipynb) | [HTML](outputs/html/01_what_did_we_observe.html) |
+| **2. How do the spectra change?** The 19 time-colored overlays; choose a source | [Spectral histories](notebooks/02_how_do_the_spectra_change.ipynb) | [HTML](outputs/html/02_how_do_the_spectra_change.html) |
+| **3. Do the broad lines follow the continuum?** Expanded sample and example histories | [Line–continuum changes](notebooks/03_do_lines_follow_the_continuum.ipynb) | [HTML](outputs/html/03_do_lines_follow_the_continuum.html) |
+| **4. Which sources brighten, fade, or reverse?** Continuum, light curves and line EW | [Direction and reversals](notebooks/04_which_sources_change_direction.ipynb) | [HTML](outputs/html/04_which_sources_change_direction.html) |
+| **5. What drives the changes?** Accretion, obscuration and geometry; P14388/P15439 timelines | [Physical explanations — open investigation](notebooks/05_what_drives_the_changes.ipynb) | [HTML](outputs/html/05_what_drives_the_changes.html) |
+| **6. Does selection history help?** Selection groups, literature status and redshift coverage | [Selection and redshift](notebooks/06_does_selection_history_help.ipynb) | [HTML](outputs/html/06_does_selection_history_help.html) |
+| **7. Can archival spectra predict Palomar?** Conditional predictions, chronological tests and sensitivity checks | [Archival predictions](notebooks/07_can_archives_predict_palomar.ipynb) | [HTML](outputs/html/07_can_archives_predict_palomar.html) |
 
-[All 95 source pages](outputs/full_spectrum_review_20261108/index.html) · [190-page full-spectrum/coverage atlas](outputs/full_spectrum_review_20261108/all_95_full_spectra.pdf) · [full-sample methods and findings](FULL_SPECTRUM_REVIEW_20261108.md).
+For the most recent discussion, open **07**; selection and redshift are **06**, the original line–continuum plot is **03**, and physical explanations are **05**. The notebooks have embedded outputs, so you can read them without rerunning the analysis. HTML provides the same outputs without Jupyter.
 
-## What to inspect
+Notebook **07** freezes an archival-only conditional prediction protocol for 17 assessable histories, with 58 chronological archival checks. It shows why broad prediction intervals, continuum extrapolation and calibration sensitivity currently prevent a secure physical-response failure claim. It also documents a consequential P14388 optimizer/decomposition correction; its broad-line state remains unresolved.
 
-**New 12 November:** [WISE manifold methods and findings](MANIFOLD_REVIEW_20261112.md). The frozen map now contains 93 of 95 objects; two preprocessing failures remain explicitly accounted for. WISE amplitude and historical direction show stronger spatial associations than redshift in a common 83-object comparison. Redshift and program selection still matter. No current spectral metric or dated line-change metric survives the exploratory comparison correction. Notebook 07 includes all 41 diagnostic windows, supplementary broad-line models, historical changes, direct WISE–line tests and redshift/program sensitivity checks.
+Its latest side-by-side check compares **P8205 and S621** with refreshed independent imaging and alternative standard-star calibrations. Imaging supports P8205's primary flux scale. S621's apparent line-response discrepancy disappears with the delivered alternative calibration, but imaging near Palomar is missing; its physical interpretation remains unresolved. Three new figures separate brightness, line contrast and prediction sensitivity.
 
-In notebook 00, set `SOURCE` to any name in the inventory. It shows all retained spectra, explicit coverage/mask status, and histories and cutouts for every accessible diagnostic feature. In notebook 03, choose `FEATURE` and `SUBSET` (`main`, `JWST` or `all`). No source is dropped for lacking the three original broad-line diagnostics or an archival comparison.
+The latest section in **06** refits P15439 and P14703 with common empirical-iron models. It revises their earlier provisional similarity, shows continuum/core sensitivities, and records that the pair no longer passes the original continuum-change matching tolerance. The full-sample plots remain earlier snapshots.
 
-The inventory contains 41 named windows across UV complexes, higher Balmer lines, helium, iron, narrow/coronal regions, host absorption and red features. Full spectra remain visible outside those windows. The 14,801 source/epoch/feature records include missing-data reasons; 6,847 allow signed local indices. These are **not** isolated line-flux measurements or detection counts. The review flags identify regions to inspect, with calibration, aperture and blending still requiring adjudication.
+## How to use this workspace
 
-## Data and implementation
+- **Read:** open a notebook or its HTML version.
+- **Explore:** edit a `SOURCE`, `MIN_SPECTRA` or `THRESHOLD` cell and run the following cells. Normal execution reads saved local data; it does not launch archive downloads or expensive fits.
+- **Discuss:** add observations to the final **Discussion notes** cell, or add cells beside a plot. These notebooks are working documents.
+- **Revisit earlier work:** use the [reference notebook index](notebooks/reference/README.md). The eight earlier notebooks remain available with their outputs.
 
-- [Source inventory](outputs/full_spectrum_review_20261108/source_inventory.csv), [epochs](outputs/full_spectrum_review_20261108/epochs.csv), [feature definitions](outputs/full_spectrum_review_20261108/feature_definitions.csv).
-- [Every feature measurement/status](outputs/full_spectrum_review_20261108/feature_measurements.csv), [date-defined comparisons](outputs/full_spectrum_review_20261108/feature_comparisons.csv), [unconfirmed review queue](outputs/full_spectrum_review_20261108/review_queue.csv).
-- [Full-spectrum analysis and plotting](full_spectrum_review.py), [full-sample notebook builder](build_full_spectrum_notebooks.py), [all-four notebook builder](build_evolution_notebooks.py), [execution/HTML export](execute_notebooks.py).
-- [P8205/P12889 detailed methods](EVOLUTION_FOLLOWUP_20261108.md), [fitting implementation](evolution_followup.py), [every optimizer start](outputs/evolution_followup_20261108/all_starts.csv).
+The science sample is **95 eligible objects**, including 23 JWST targets. The original 19 were a rich-history subset with at least five retained spectra. The current figures contain **32 Hβ / 45 Mg II archival–Palomar pairs** and **162 Hβ / 145 Mg II historical intervals**. Points, intervals and distinct objects are counted separately in notebook 03.
 
-Normal notebook execution reads saved local inputs without network access. Rebuilding notebook source replaces manual edits; save notes or work in a copy before rebuilding. Re-execution itself preserves source cells. The optional expensive-refit switch remains off by default.
+These are exploratory comparisons. Calibration, host light, model dependence and weak-line limits remain unresolved; notebook 05 does not assign a mechanism or claim accretion has stopped.
+
+## Where things live
+
+| Location | Contents |
+|---|---|
+| [notebooks/](notebooks/) | The seven current question notebooks |
+| [notebooks/reference/](notebooks/reference/README.md) | Earlier spectral reviews, cases, repeat-state and WISE studies |
+| [outputs/html/](outputs/html/) | Browser versions |
+| [outputs/](outputs/) | Dated figures, tables, spectra, manifests and fits; paths preserved |
+| [outputs/workspace_backups/](outputs/workspace_backups/) | Verified notebook backups before reorganization or explicit rebuilds |
+| Python files beside this README | Reproducible analysis and plot builders, kept at existing paths |
+
+Older reports remain as methods/history: [full-spectrum methods](FULL_SPECTRUM_REVIEW_20261108.md), [December screen](PALOMAR_HISTORY_SCREEN_20261212.md), [reassessment](REASSESSMENT_20261108.md). The older `PALOMAR_FINDINGS_REPORT.md` and `PALOMAR_PAPER.md` contain superseded interpretations.
+
+## Run or rebuild
+
+From the repository root, using Python with the packages in [requirements.txt](requirements.txt):
 
 ```sh
-OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python exploration/palomar_2026/execute_notebooks.py
-OPENBLAS_NUM_THREADS=1 /opt/anaconda3/bin/python -m unittest discover -s exploration/palomar_2026 -p 'test_*.py' -v
+# Execute the seven current notebooks and refresh HTML; preserve source cells and notes.
+OPENBLAS_NUM_THREADS=1 python exploration/palomar_2026/execute_notebooks.py
+
+# Or execute just one question.
+OPENBLAS_NUM_THREADS=1 python exploration/palomar_2026/execute_notebooks.py 03
+
+# Create missing notebooks; existing notebooks and edits are preserved.
+python exploration/palomar_2026/build_question_notebooks.py
+
+# Deliberate rebuild: back up existing notebooks, then replace their cells.
+python exploration/palomar_2026/build_question_notebooks.py --replace
+
+# Earlier studies are separate from the current questions.
+OPENBLAS_NUM_THREADS=1 python exploration/palomar_2026/execute_notebooks.py --reference 00
 ```
 
-The eight active notebooks contain 51 executed code cells with no errors. The new manifold notebook has seven executed cells; all 40 analysis tests pass. Original reductions remain separate. Executed notebooks, derived data and backups stay local and git-ignored because some inputs are collaboration data; nothing here publishes them.
+Each notebook links to its tables and identifies the relevant plot builder. Re-execution reads saved products; it does not automatically rerun the fitting pipeline.
 
-## Supporting and historical work
-
-The [independent reassessment](REASSESSMENT_20261108.md) audits the whole observing run and corrects earlier counts, source identities and interpretation problems. The [six-source pilot](EVOLUTION_ATLAS_20261108.md) and its [24-page fit atlas](outputs/evolution_atlas_20261108/six_source_evolution_atlas.pdf) provide detailed uncertainty experiments for those selected cases. They are not the entry point for deciding what the full sample offers.
-
-Eight superseded notebooks were removed from the active folder after replacement verification. Their original bytes and README are in the [verified ZIP backup](outputs/retired_notebooks_20261108.zip). Earlier measurements and HTML remain for traceability. `build_notebooks.py` and `build_paper_notebooks.py` are legacy builders.
-
-[PALOMAR_FINDINGS_REPORT.md](PALOMAR_FINDINGS_REPORT.md) and [PALOMAR_PAPER.md](PALOMAR_PAPER.md) retain historical statements explicitly superseded by the reassessment. They are not current science summaries.
+Executed notebooks, HTML and data products remain local and git-ignored under the existing collaboration-data policy. Builders and this guide are source-controlled. Nothing is published by this reorganization.

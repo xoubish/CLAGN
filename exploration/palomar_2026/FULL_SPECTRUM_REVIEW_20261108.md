@@ -4,11 +4,11 @@ The six-source atlas was a pilot and the P8205/P12889 work addressed two modelin
 
 ## Open these first
 
-- [00 — any-source full-spectrum review](notebooks/00_evolution_overview.ipynb), or its [executed HTML](outputs/html/00_evolution_overview.html). Change `SOURCE` to any of the 95 names. Every accessible feature has both a history panel and a spectral cutout with every retained epoch.
-- [03 — cross-source feature review](notebooks/03_all_sources_all_features.ipynb), or its [executed HTML](outputs/html/03_all_sources_all_features.html). Change `FEATURE` and select main, JWST or both.
+- [00 — any-source full-spectrum review](notebooks/reference/00_evolution_overview.ipynb), or its [executed HTML](outputs/html/00_evolution_overview.html). Change `SOURCE` to any of the 95 names. Every accessible feature has both a history panel and a spectral cutout with every retained epoch.
+- [03 — cross-source feature review](notebooks/reference/03_all_sources_all_features.ipynb), or its [executed HTML](outputs/html/03_all_sources_all_features.html). Change `FEATURE` and select main, JWST or both.
 - [All 95 source pages](outputs/full_spectrum_review_20261108/index.html) and the [190-page full-spectrum/coverage atlas](outputs/full_spectrum_review_20261108/all_95_full_spectra.pdf).
 
-Notebooks [01 — P8205](notebooks/01_P8205_differential_evolution.ipynb) and [02 — P12889](notebooks/02_P12889_halpha_degeneracy.ipynb) remain detailed case studies. They do not define the sample or the feature selection.
+Notebooks [01 — P8205](notebooks/reference/01_P8205_differential_evolution.ipynb) and [02 — P12889](notebooks/reference/02_P12889_halpha_degeneracy.ipynb) remain detailed case studies. They do not define the sample or the feature selection.
 
 ## What is included
 

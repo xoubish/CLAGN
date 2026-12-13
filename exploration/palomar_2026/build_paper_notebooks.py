@@ -4,6 +4,7 @@ Current reviews use build_evolution_notebooks.py. Running this recreates the
 superseded pilot notebooks; use only for deliberate historical reconstruction.
 """
 from pathlib import Path
+from notebook_workspace import save_reference
 import nbformat as nbf
 
 HERE=Path(__file__).resolve().parent
@@ -20,7 +21,8 @@ import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from IPython.display import display, Image, Markdown
-HERE = Path.cwd().parent if Path.cwd().name == 'notebooks' else Path.cwd()
+ROOT = next(p for p in [Path.cwd(), *Path.cwd().parents] if (p/'exploration/palomar_2026/analysis.py').exists())
+HERE = ROOT/'exploration/palomar_2026'
 sys.path.insert(0, str(HERE))
 from paper_protocol import OUT
 pd.set_option('display.max_colwidth', 80)
@@ -32,7 +34,7 @@ epochs = pd.read_csv(OUT/'pilot_epochs.csv')
 
 def save(name,cells):
     book=nbf.v4.new_notebook(cells=cells,metadata=dict(kernelspec=dict(display_name='Python 3',language='python',name='python3')))
-    nbf.write(book,HERE/'notebooks'/name)
+    save_reference(book, name)
     print(name)
 
 

@@ -49,7 +49,7 @@ def main():
         for href in re.findall(r'\]\(([^)]+)\)',text):
             if not href.startswith(('https://','http://','#')) and not (parent/href.split('#')[0]).exists():broken.append(href)
     for name in ['00_evolution_overview','03_all_sources_all_features']:
-        path=R.HERE/'notebooks'/f'{name}.ipynb';book=nbformat.read(path,as_version=4);nbformat.validate(book)
+        path=R.HERE/'notebooks/reference'/f'{name}.ipynb';book=nbformat.read(path,as_version=4);nbformat.validate(book)
         cells=[x for x in book.cells if x.cell_type=='code']
         assert all(x.execution_count is not None for x in cells)
         assert not any(o.output_type=='error' for x in cells for o in x.outputs)

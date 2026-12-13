@@ -12,7 +12,7 @@ Central question: **How does the emission-line spectrum respond to the observed 
 
 ## Sample and scientific roles
 
-Define **overlapping, question-specific subsets** using coverage, cadence, calibration and measurement sensitivity. Do not require every object to answer every question, and do not select a subset by whether it gives the desired physical result. The [membership notebook](notebooks/06_full_sample_paper_framework.ipynb) exposes each object's current eligibility; the [95-row matrix](outputs/paper_sample_20261108/source_question_membership.csv) and [subset definitions/counts](outputs/paper_sample_20261108/question_subset_counts.csv) are reproducible.
+Define **overlapping, question-specific subsets** using coverage, cadence, calibration and measurement sensitivity. Do not require every object to answer every question, and do not select a subset by whether it gives the desired physical result. The [membership notebook](notebooks/reference/06_full_sample_paper_framework.ipynb) exposes each object's current eligibility; the [95-row matrix](outputs/paper_sample_20261108/source_question_membership.csv) and [subset definitions/counts](outputs/paper_sample_20261108/question_subset_counts.csv) are reproducible.
 
 | Question | Current opportunity | What remains to establish |
 |---|---|---|

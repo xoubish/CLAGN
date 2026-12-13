@@ -40,7 +40,7 @@ def main():
     provenance=json.loads((OUT/'provenance.json').read_text())
     for path,digest in provenance['hashes'].items():
         assert hashlib.sha256((HERE/path).read_bytes()).hexdigest()==digest,path
-    path=HERE/'notebooks/04_return_state_candidates.ipynb'
+    path=HERE/'notebooks/reference/04_return_state_candidates.ipynb'
     book=nbformat.read(path,as_version=4);nbformat.validate(book)
     cells=[c for c in book.cells if c.cell_type=='code']
     assert all(c.execution_count is not None for c in cells)

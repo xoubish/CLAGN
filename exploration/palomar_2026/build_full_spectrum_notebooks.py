@@ -1,5 +1,6 @@
 """The full-sample entry notebook and cross-source feature review."""
 from pathlib import Path
+from notebook_workspace import save_reference
 import nbformat as nb
 
 HERE=Path(__file__).resolve().parent
@@ -169,7 +170,7 @@ These are inspection leads from the expanded windows, not a new exclusive source
 def main():
     for name,cells in zip(NAMES,[overview_cells(),feature_cells()]):
         book=nb.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
-        nb.validate(book);nb.write(book,HERE/'notebooks'/f'{name}.ipynb')
+        save_reference(book, name)
     print('Built full-sample notebooks:',', '.join(NAMES))
 
 

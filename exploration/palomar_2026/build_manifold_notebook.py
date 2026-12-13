@@ -167,6 +167,7 @@ Start with the [interactive manifold explorer](../outputs/manifold_review_202611
 
 The original **W1-only** model is frozen. 87 coordinates were recovered from existing records, six objects were projected through the same saved model and preprocessing, and two are explicitly unmapped because that preprocessing failed. All 95 remain in the audit. This is not a newly fitted map of the observed targets.
 '''),code('''from pathlib import Path
+from notebook_workspace import save_reference
 import pandas as pd
 import numpy as np
 from IPython.display import display, Image
@@ -235,7 +236,7 @@ The manifold provides a record of earlier infrared behavior. The new spectroscop
 See the [original local manifold paper](../../../reference/papers/Hemmati_2026_ApJ_998_130.pdf) and [UMAP's cautions about interpreting apparent clusters](https://umap-learn.readthedocs.io/en/latest/clustering.html). No training labels or region names establish a changing-look classification for these spectra.
 ''')]
     book=nb.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
-    nb.validate(book);nb.write(book,HERE/'notebooks/07_wise_manifold_and_spectra.ipynb')
+    save_reference(book, '07_wise_manifold_and_spectra')
 
 
 if __name__=='__main__':

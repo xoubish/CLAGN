@@ -38,7 +38,7 @@ def main():
             target=href.split('#')[0]
             if not (parent/target).exists():missing.append(str(parent/target))
     for name in NAMES:
-        path=HERE/'notebooks'/f'{name}.ipynb';book=nbformat.read(path,as_version=4);nbformat.validate(book)
+        path=HERE/'notebooks/reference'/f'{name}.ipynb';book=nbformat.read(path,as_version=4);nbformat.validate(book)
         cells=[c for c in book.cells if c.cell_type=='code']
         assert all(c.execution_count is not None for c in cells)
         assert not any(o.output_type=='error' for c in cells for o in c.outputs)
@@ -51,7 +51,7 @@ def main():
         books.append(dict(name=name,executed_cells=len(cells),embedded_images=images))
     # This validator owns these four notebooks; later scientific notebooks have
     # their own validation and must not invalidate the earlier fit audit.
-    assert set(NAMES).issubset({p.stem for p in (HERE/'notebooks').glob('*.ipynb')})
+    assert set(NAMES).issubset({p.stem for p in (HERE/'notebooks/reference').glob('*.ipynb')})
     for name in ['README.md','EVOLUTION_FOLLOWUP_20261108.md']:check_links((HERE/name).read_text(),HERE)
     assert not missing,missing
     with zipfile.ZipFile(HERE/'outputs/retired_notebooks_20261108.zip') as archive:

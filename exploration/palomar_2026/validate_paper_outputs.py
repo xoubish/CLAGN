@@ -54,7 +54,7 @@ def main():
     assert len(pd.read_csv(OUT/'injection_recovery.csv'))==72
     books=[]
     for prefix in ['06','07']:
-        path=next((HERE/'notebooks').glob(prefix+'_*.ipynb'))
+        path=next((HERE/'notebooks/reference').glob(prefix+'_*.ipynb'))
         nb=nbformat.read(path,as_version=4);cells=[c for c in nb.cells if c.cell_type=='code']
         assert all(c.execution_count is not None for c in cells)
         assert not any(o.output_type=='error' for c in cells for o in c.outputs)

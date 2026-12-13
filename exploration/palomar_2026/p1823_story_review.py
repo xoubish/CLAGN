@@ -134,6 +134,7 @@ The independent optical light curve establishes a brightening from about 18.65 m
 
 [SDSS explicitly cautions against using legacy FIELDQUALITY alone](https://www.sdss.org/dr20/bhm/caveats/#fieldquality-flag). Flagged spectra below are **unadjudicated**, not restored automatically to the global candidate counts. All local pixel noise, calibration, coadd definitions and contemporaneous photometry still need review.
 '''),code('''from pathlib import Path
+from notebook_workspace import save_reference
 import pandas as pd
 from IPython.display import display, Image
 ROOT=next(p for p in [Path.cwd(),*Path.cwd().parents] if (p/'scripts/observed_ngps.py').exists())
@@ -163,7 +164,7 @@ Build a calibrated, dated spectral sequence and fit the covered lines together w
 **Decision:** promote P1823 to a lead evolution case. The 13-object matched-state census is a sub-analysis, not the definition of the whole paper sample. Do not assume an interesting source must pass a large-excursion-and-return cut.
 ''')]
     book=nb.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
-    nb.write(book,HERE/'notebooks/05_P1823_evolution_story.ipynb')
+    save_reference(book, '05_P1823_evolution_story')
     print(table[['epoch_id','status','synthetic_g','phot_g','spec_minus_phot_g']].round(3).to_string(index=False))
 
 

@@ -4,6 +4,7 @@ Wavelength eligibility is geometric only, never a line detection or fit-quality
 claim. Existing matched-state screens retain their original stricter definitions.
 """
 from pathlib import Path
+from notebook_workspace import save_reference
 import hashlib
 import json
 import numpy as np
@@ -132,7 +133,7 @@ display(members.loc[members.name.eq(SOURCE)].T)
 5. Repeatability at comparable continuum states, including the 13 current candidates; distinguish ordinary lags from additional history dependence.
 6. One synthesis connecting those results, with complete per-source records in the atlas/appendix. Avoid presenting several unrelated surveys inside the paper.
 ''')],metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
-    nb.validate(book);nb.write(book,HERE/'notebooks/06_full_sample_paper_framework.ipynb')
+    save_reference(book, '06_full_sample_paper_framework')
     print(counts[['question_subset','objects','main_tag','JWST_tag']].to_string(index=False))
 
 

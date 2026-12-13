@@ -1,5 +1,6 @@
 """Build the auditable candidate notebook and per-source light-curve atlas."""
 from pathlib import Path
+from notebook_workspace import save_reference
 import json
 import nbformat as nb
 import numpy as np
@@ -139,7 +140,7 @@ Missing contemporaneous photometry is an unknown state, not a negative scientifi
 Inputs are frozen locally. To refresh the census after revising explicit criteria, run `return_state_census.py`, then `build_return_state_notebook.py`. Public forced records were retrieved with [the ALeRCE client’s documented endpoint](https://alerce.readthedocs.io/en/latest/_modules/alerce/ztf_search.html); [field definitions](https://alerce.readthedocs.io/en/latest/models/ztf_forced_photometry.html) describe the corrected magnitudes and reference IDs. No new observing or forced-photometry job was submitted.
 ''')]
     book=nb.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'}})
-    nb.validate(book);nb.write(book,HERE/'notebooks/04_return_state_candidates.ipynb')
+    save_reference(book, '04_return_state_candidates')
     print(f'Built notebook and {len(summary)}-page candidate atlas.')
 
 

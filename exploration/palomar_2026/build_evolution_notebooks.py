@@ -1,9 +1,10 @@
 """Build the four current, editable scientific review notebooks."""
 from pathlib import Path
+from notebook_workspace import save_reference
 import nbformat as nb
 
 HERE=Path(__file__).resolve().parent
-DEST=HERE/'notebooks'
+DEST=HERE/'notebooks/reference'
 NAMES=['00_evolution_overview','01_P8205_differential_evolution','02_P12889_halpha_degeneracy','03_all_sources_all_features']
 SETUP='''from pathlib import Path
 import sys, os, json
@@ -35,7 +36,7 @@ def code(text):return nb.v4.new_code_cell(text.strip())
 def save(name,cells):
     book=nb.v4.new_notebook(cells=cells,metadata={'kernelspec':{'display_name':'Python 3','language':'python','name':'python3'},
         'language_info':{'name':'python','version':'3.12'}})
-    nb.validate(book);nb.write(book,DEST/f'{name}.ipynb')
+    save_reference(book, name)
 
 
 def main():

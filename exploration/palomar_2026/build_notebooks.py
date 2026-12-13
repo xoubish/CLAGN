@@ -4,11 +4,12 @@ Running this historical builder recreates superseded notebooks in the active
 folder. Use only for deliberate reconstruction of the old analysis.
 """
 from pathlib import Path
+from notebook_workspace import save_reference
 import sys
 import nbformat as nb
 
 HERE = Path(__file__).resolve().parent
-DEST = HERE/'notebooks'
+DEST = HERE/'notebooks/reference'
 SETUP = '''from pathlib import Path
 import sys, os
 ROOT = next(p for p in [Path.cwd(), *Path.cwd().parents] if (p / 'scripts/observed_ngps.py').exists())
@@ -50,7 +51,7 @@ def save(name, cells):
         'kernelspec': {'display_name': 'Python 3', 'language': 'python', 'name': 'python3'},
         'language_info': {'name': 'python', 'version': '3.12'}})
     nb.validate(book)
-    nb.write(book, DEST/f'{name}.ipynb')
+    save_reference(book, name)
 
 
 def main():

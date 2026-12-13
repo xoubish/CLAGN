@@ -8,9 +8,9 @@
 
 | Notebook | What to check | Browser version |
 |---|---|---|
-| [00 — overview](notebooks/00_evolution_overview.ipynb) | All 95 eligible sources, six-source histories, selectable source inspection, missing data and uncertainties | [HTML](outputs/html/00_evolution_overview.html) |
-| [01 — P8205](notebooks/01_P8205_differential_evolution.ipynb) | Actual UV iron templates, every epoch, line/continuum/EW histories, model comparisons and residuals | [HTML](outputs/html/01_P8205_differential_evolution.html) |
-| [02 — P12889](notebooks/02_P12889_halpha_degeneracy.ipynb) | Every Hα epoch, all starting points, reconstruction of competing solutions, broader model choices | [HTML](outputs/html/02_P12889_halpha_degeneracy.html) |
+| [00 — overview](notebooks/reference/00_evolution_overview.ipynb) | All 95 eligible sources, six-source histories, selectable source inspection, missing data and uncertainties | [HTML](outputs/html/00_evolution_overview.html) |
+| [01 — P8205](notebooks/reference/01_P8205_differential_evolution.ipynb) | Actual UV iron templates, every epoch, line/continuum/EW histories, model comparisons and residuals | [HTML](outputs/html/01_P8205_differential_evolution.html) |
+| [02 — P12889](notebooks/reference/02_P12889_halpha_degeneracy.ipynb) | Every Hα epoch, all starting points, reconstruction of competing solutions, broader model choices | [HTML](outputs/html/02_P12889_halpha_degeneracy.html) |
 
 All three are executed and editable. Normal execution reads saved local inputs and makes the plots without network access. In notebook 00, change `SOURCE` to inspect another atlas source. In notebook 01, change `EPOCH` to compare fits to another spectrum. Each notebook ends with space for your review notes. The optional expensive refit switch defaults to off.
 

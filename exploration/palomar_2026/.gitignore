@@ -1,4 +1,8 @@
 # Executed notebooks and derived products can contain collaboration spectra.
-notebooks/
+notebooks/*
+!notebooks/README.md
+!notebooks/reference/
+notebooks/reference/*
+!notebooks/reference/README.md
 outputs/
 .cache/

@@ -2,7 +2,7 @@
 
 The full 95-source census yields **13 provisional objects with spectra at similar observed optical brightness and color: 11 main-sample and 2 JWST**. Four have a qualifying Palomar comparison. Three show a modest intervening excursion and return in archival comparisons. The strong claim—spectral state depending on history at fixed nuclear continuum—is still untested.
 
-**Follow-up from P1823:** the [dedicated evolution notebook](notebooks/05_P1823_evolution_story.ipynb) establishes an independently observed sustained brightening and exposes 25 distinct local epochs, including ten dates excluded by the conservative field-quality gate. These flagged spectra need individual assessment: [SDSS cautions that legacy FIELDQUALITY alone is insufficient](https://www.sdss.org/dr20/bhm/caveats/#fieldquality-flag). The counts below remain conditional on the retained-epoch inventory. They are a matched-state sub-analysis, not the boundary of the broader evolution paper or the maximum recoverable sample.
+**Follow-up from P1823:** the [dedicated evolution notebook](notebooks/reference/05_P1823_evolution_story.ipynb) establishes an independently observed sustained brightening and exposes 25 distinct local epochs, including ten dates excluded by the conservative field-quality gate. These flagged spectra need individual assessment: [SDSS cautions that legacy FIELDQUALITY alone is insufficient](https://www.sdss.org/dr20/bhm/caveats/#fieldquality-flag). The counts below remain conditional on the retained-epoch inventory. They are a matched-state sub-analysis, not the boundary of the broader evolution paper or the maximum recoverable sample.
 
 | Selection or evidence | Main | JWST | Total |
 |---|---:|---:|---:|
@@ -57,7 +57,7 @@ Broadband r and g−r include host and line light. The tolerances do not yet des
 
 ## Review artifacts
 
-- [Executed notebook 04](notebooks/04_return_state_candidates.ipynb) and [browser version](outputs/html/04_return_state_candidates.html).
+- [Executed notebook 04](notebooks/reference/04_return_state_candidates.ipynb) and [browser version](outputs/html/04_return_state_candidates.html).
 - [All 17 candidate light curves](outputs/return_state_20261108/candidate_lightcurves.pdf), including the four loose-only sources.
 - [Candidate source table](outputs/return_state_20261108/candidate_sources.csv), [all reference pairs](outputs/return_state_20261108/candidate_pairs.csv), and [all epoch pairs considered](outputs/return_state_20261108/all_epoch_pairs.csv).
 - [Every source and selection status](outputs/return_state_20261108/source_funnel.csv), [epoch photometry coverage](outputs/return_state_20261108/epoch_photometry_coverage.csv), [tolerance sensitivity](outputs/return_state_20261108/sensitivity_counts.csv), and [frozen nightly measurements](outputs/return_state_20261108/nightly_photometry.csv).
