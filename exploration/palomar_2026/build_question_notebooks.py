@@ -459,6 +459,18 @@ def main():
     books['06_does_selection_history_help'][-1:-1] = common_fit_cells(md, code)
     from build_archival_prediction_notebook import cells as prediction_cells
     books['07_can_archives_predict_palomar'] = prediction_cells(md, code, SETUP, notes)
+    from build_contrast_notebook import cells as contrast_cells
+    books['08_which_changes_can_we_trust'] = contrast_cells(md, code, SETUP, notes)
+    from build_flux_scale_notebook import cells as flux_scale_cells
+    books['09_what_is_the_palomar_flux_scale'] = flux_scale_cells(md, code, SETUP, notes)
+    from build_line_response_notebook import cells as line_response_cells
+    books['10_how_does_line_flux_respond'] = line_response_cells(md, code, SETUP, notes)
+    from build_comparison_notebook import cells as comparison_cells
+    books['11_is_our_sample_ordinary'] = comparison_cells(md, code, SETUP, notes)
+    from build_infrared_test_notebook import cells as infrared_test_cells
+    books['12_does_the_infrared_term_survive'] = infrared_test_cells(md, code, SETUP, notes)
+    from build_memory_notebook import cells as memory_cells
+    books['13_does_the_line_follow_the_past'] = memory_cells(md, code, SETUP, notes)
     existing = [ACTIVE/f'{name}.ipynb' for name in books if (ACTIVE/f'{name}.ipynb').exists()]
     if args.replace and existing:
         folder = HERE/'outputs/workspace_backups'

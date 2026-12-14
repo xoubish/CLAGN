@@ -38,7 +38,7 @@ def write_index(out):
 <style>body{font:17px/1.6 system-ui;max-width:960px;margin:3rem auto;padding:0 1.5rem;color:#243344}
 a{color:#146b8a}li{margin:.7rem 0}h1,h2{line-height:1.2}p{max-width:780px}</style>
 <h1>Palomar — questions and plots</h1>
-<p>Current discussion: 12 December 2026. Start with archival predictions (07), selection history and redshift (06),
+<p>Current discussion: 12 December 2026. Start with reliable contrast changes (08), archival predictions (07), selection history and redshift (06),
 the line–continuum comparison (03), or physical explanations (05).
 These pages contain executed local notebook outputs. Edit discussion notes in the corresponding Jupyter notebooks.</p>
 <p><a href="../../README.md">Workspace guide</a> · <a href="../../notebooks/">Editable notebooks</a></p>

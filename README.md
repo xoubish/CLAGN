@@ -1,6 +1,6 @@
 # Palomar CLAGN observing project
 
-**Current discussion — 12 December:** [seven question notebooks with plots and editable notes](exploration/palomar_2026/README.md) · [read in a browser](exploration/palomar_2026/outputs/html/index.html). Start with archival predictions of Palomar (07), selection and redshift (06), the expanded line–continuum comparison (03), or accretion, obscuration and geometry (05).
+**Current discussion — 12 December:** [eight question notebooks with plots and editable notes](exploration/palomar_2026/README.md) · [read in a browser](exploration/palomar_2026/outputs/html/index.html). Start with reliable contrast changes across the sample (08), archival predictions of Palomar (07), selection and redshift (06), or the expanded line–continuum comparison (03).
 
 **12 November WISE analysis:** [interactive view of the Palomar sample on the frozen manifold](exploration/palomar_2026/outputs/manifold_review_20261112/manifold_explorer.html) · [executed notebook 07](exploration/palomar_2026/notebooks/reference/07_wise_manifold_and_spectra.ipynb) · [findings and limits](exploration/palomar_2026/MANIFOLD_REVIEW_20261112.md). All 95 accounted for; 93 mapped. WISE-history structure persists after redshift adjustment; no corrected spectral association is established yet.
 
