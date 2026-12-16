@@ -22,7 +22,7 @@
 \author{\todo{co-authors}}
 
 \begin{abstract}
-We combine new Palomar/NGPS spectra of 95 quasars selected as changing-look candidates, two-epoch SDSS spectroscopy of about 2,100 ordinary quasars, ZTF light curves and SPHEREx 0.75--5\,$\mu$m spectrophotometry to ask whether changing-look events are distinct from ordinary quasar variability. In the ordinary population the optical variability timescale scales with black hole mass as $M^{0.40}$ and the amplitude with Eddington ratio as $\ledd^{-0.20}$. \hb\ flux changes exceeding a factor of two occur in 12\% of quasars near 4\% of Eddington and 2\% near 36\%; the distribution widens by the same factor as the continuum amplitude, and brightening is as common as dimming. The Palomar sample responds like the ordinary population (\hb\ responsivity 0.74, \mgii\ 0.30). SPHEREx shows that 66 of 89 are currently steady at 3.4\,$\mu$m; continuum and \hb\ changes at Palomar track the dust change over the same interval ($\rho = 0.50$ and 0.58), and the objects now changing have lower Eddington ratios (6\% against 17\%). Line ratios exclude variable obscuration: \mgii/\hb\ rises as quasars dim ($-0.41$ dex per dex of continuum), opposite to the dust prediction, and quasars with low \hb/\oiii\ subsequently brighten. We conclude that most changing-look classifications in this sample are the tail of ordinary variability, most common at low Eddington ratio. As a further result, two spectra per object and the light curve between them recover the \hb\ response delay statistically: 45 days at $L_{5100} < 10^{44.5}$\,erg\,s$^{-1}$ and 250 days above, increasing with luminosity as reverberation mapping predicts.
+We combine new Palomar/NGPS spectra of 95 quasars selected as changing-look candidates, two-epoch SDSS spectroscopy of about 2,100 ordinary quasars, ZTF light curves and SPHEREx 0.75--5\,$\mu$m spectrophotometry to ask whether changing-look events are distinct from ordinary quasar variability. In the ordinary population the optical variability timescale scales with black hole mass as $M^{0.40}$ and the amplitude with Eddington ratio as $\ledd^{-0.20}$. Changes in broad \hb\ exceeding a factor of two, measured against \oiii, occur in 7.6\% of quasars near 4\% of Eddington and 0.2\% near 37\%; the distribution widens by the same factor as the continuum amplitude, brightening is as common as dimming, and the lowest Eddington quarter holds an excess of very large changes (11 where 4 are expected). The Palomar sample responds like the ordinary population (\hb\ responsivity 0.74, \mgii\ 0.30). SPHEREx shows that 66 of 89 are currently steady at 3.4\,$\mu$m; continuum and \hb\ changes at Palomar track the dust change over the same interval ($\rho = 0.50$ and 0.58), and the objects now changing have lower Eddington ratios (6\% against 17\%). Line ratios exclude variable obscuration: \mgii/\hb\ rises as quasars dim ($-0.35$ dex per dex of continuum), opposite to the dust prediction, and quasars with low \hb/\oiii\ subsequently brighten. We conclude that most changing-look classifications in this sample are the wide end of ordinary variability at low Eddington ratio, with a small additional group of extreme changes there. As a further result, two spectra per object and the light curve between them recover the \hb\ response delay statistically: 30 days at $L_{5100} < 10^{44.5}$\,erg\,s$^{-1}$ and 60 days above, increasing with luminosity as reverberation mapping predicts.
 \end{abstract}
 
 \keywords{\todo{keywords}}
@@ -100,7 +100,7 @@ We combine new Palomar/NGPS spectra of 95 quasars selected as changing-look cand
 \startdata
 Palomar/NGPS spectra, Sep--Oct 2026 & 95 (100 visits) & New epoch; 32 \hb\ and 45 \mgii\ archive--Palomar pairs \\
 Palomar flux scale & 59 pairs & Absolute scale from ZTF imaging and narrow lines \\
-Ordinary quasars, two SDSS spectra & 2,119 (\hb) & Reference line changes over 1--15 years \\
+Ordinary quasars, two SDSS spectra & 2,057 (\hb) & Reference line changes over 4--8 rest-frame years \\
 The same, with ZTF at the first epoch & 1,086 & Delay measurement \\
 Ordinary quasars, ZTF light curves and masses & 4,058 & Variability timescale and amplitude \\
 NEOWISE, 2010--2024 & 95 & Dust history \\
@@ -122,13 +122,13 @@ SPHEREx, 2025--2026 & 92 & 3--4 infrared spectra per object around the Palomar e
 
 \todo{Outline:}
 \begin{itemize}
-\item \textbf{Line and continuum fitting.} The model (power law, iron template, broad and narrow components), which lines, and how errors are estimated. SDSS pipeline values for the reference sample, our own fits for Palomar. \todo{Check: refit the reference spectra with our code, or show the two methods agree on a subset.}
-\item \textbf{Line changes between epochs.} How a change is defined in dex, how the Palomar flux scale enters, and which pairs are dropped.
+\item \textbf{Line measurement.} Reference sample: each line integrated directly over a fixed rest-frame window above a straight continuum, with the narrow core left out (broad \hb\ 4800--4925\,\AA, \mgii\ 2740--2860\,\AA, \ha\ 6450--6680\,\AA, \oiii\ 4992--5022\,\AA). Not the SDSS pipeline fluxes: its single-Gaussian fits switch between the broad line and the narrow core from one epoch to the next (6 of the 13 most extreme pipeline changes were fit failures). Palomar sample: our own fits. \todo{Model fits for the largest changes; fixed windows miss very broad wings and include iron emission.}
+\item \textbf{Line changes between epochs.} Reference sample: change in broad \hb/\oiii, which needs no flux calibration; strong-line cut at the first epoch only, so lines that vanish are kept. Palomar: how the flux scale enters, and which pairs are dropped.
 \item \textbf{Synthetic photometry from the spectra.} The $r$-band brightness of each spectrum, used to tie the spectra to the ZTF scale; the delay result and the continuum changes in the reference sample depend on it.
-\item \textbf{Response slope.} How line flux scales with continuum, from a fit that allows for errors on both axes.
+\item \textbf{Response slope.} How line flux scales with continuum. Three estimators: line and continuum on one flux scale; both relative to \oiii; \hb/\oiii\ against the ZTF change between the epochs (independent axes, the cleanest). Noise in a continuum measured from the spectra flattens the slope.
 \item \textbf{Line ratios.} \mgii/\hb, \ha/\hb\ and \hb/\oiii; the \oiii\ flux itself as a calibration check; the dust prediction each ratio is compared with and the extinction curve assumed.
 \item \textbf{\hb/\oiii\ relative to similar quasars.} The residual at fixed luminosity and Eddington ratio, used for the regression-to-the-mean result.
-\item \textbf{Black hole masses and Eddington ratios.} Source catalogue for the reference sample; how the Palomar objects without one get theirs (20 have none yet). \todo{Check: the Eddington ratio is measured at the first epoch from the same luminosity that enters the change. Test with the two-epoch mean luminosity or an [O III]-based luminosity before Section~\ref{sec:tail} is final.}
+\item \textbf{Black hole masses and Eddington ratios.} Source catalogue for the reference sample; how the Palomar objects without one get theirs (20 have none yet). The catalogue Eddington ratio uses the first-epoch luminosity; the results are checked with the two-epoch mean luminosity and with an \oiii-based definition, which gives equal dimming and brightening.
 \item \textbf{Variability measures.} The structure function and the timescale and amplitude fit from ZTF.
 \item \textbf{Infrared change and infrared state.} The 3.4\,$\mu$m change over a spectral interval from NEOWISE and SPHEREx; the rule that labels an object steady, rising or fading; the split into rest 1\,$\mu$m and rest 2--4\,$\mu$m bands.
 \item \textbf{Selection quantities.} Manifold score, W1 fade and W1 amplitude.
@@ -156,32 +156,34 @@ SPHEREx, 2025--2026 & 92 & 3--4 infrared spectra per object around the Palomar e
 \caption{ZTF structure functions of ordinary quasars split by black hole mass at fixed luminosity (left) and by Eddington ratio (right), with damped-random-walk fits. \todo{caption} \label{fig:scalings}}
 \end{figure*}
 
-\section{Large line changes are the wide tail, at low Eddington ratio} \label{sec:tail}
+\section{Large line changes are the wide end of the distribution, at low Eddington ratio} \label{sec:tail}
 
-Among 2,119 ordinary quasars, \hb\ changed by more than a factor of two in 12\% of the lowest quarter in Eddington ratio (median 4\%) and 2\% of the highest (36\%). The typical change grows by 1.8$\times$, matching the 1.7$\times$ growth in continuum amplitude from Section~\ref{sec:scalings}. Brightening (6.8\%) is as common as dimming (5.3\%) (Figure~\ref{fig:tail}).
+Among 2,057 ordinary quasars, broad \hb\ (measured against \oiii) changed by more than a factor of two in 7.6\% of the lowest quarter in Eddington ratio (median 4\%), then 1.0\%, 0.8\% and 0.2\% in the highest (37\%). The typical change grows by 1.8$\times$, matching the 1.7$\times$ growth in continuum amplitude from Section~\ref{sec:scalings}. Dimming (3.9\%) is as common as brightening (3.7\%). The trend is unchanged when the time between spectra is included, and under Eddington ratios defined from the two-epoch mean luminosity or from \oiii\ (Figure~\ref{fig:tail}).
 
-\todo{Open: the lowest quarter has a heavier far tail (13 objects beyond four times typical, 7 in the rest) that does not survive a signal-to-noise cut. Needs a noise model; this is where a threshold near 1\% of Eddington would show.}
+Scaled by its own typical change, the lowest quarter does not have the same shape as the other three ($p = 0.02$): 11 of its objects lie beyond four times typical where 3.7 are expected ($p = 0.002$). That is about 1\% of the quarter, or 0.4\% of the whole sample, close to the changing-look rates reported by SDSS-V and DESI \citep{Zeltyn2024, Guo2025}.
+
+\todo{Open: only 29 quasars lie below 1\% of Eddington, so a threshold there cannot be tested. The 11 far-tail objects are not yet inspected or model-fitted.}
 
 \begin{figure*}
 \centering
 \includegraphics[width=0.9\textwidth]{figures/fig2_tail.png}
-\caption{Fraction of quasars whose \hb\ flux changed by more than a given amount between two spectra, in quarters of Eddington ratio. Left: in dex. Right: in units of the typical change at that Eddington ratio. \todo{caption} \label{fig:tail}}
+\caption{Fraction of quasars whose broad \hb, measured against \oiii, changed by more than a given amount between two spectra, in quarters of Eddington ratio. Left: in dex. Right: in units of the typical change at that Eddington ratio. \todo{caption} \label{fig:tail}}
 \end{figure*}
 
-\section{Line ratios exclude dust and confirm the tail} \label{sec:ratios}
+\section{Line ratios exclude dust and show regression to a long-term level} \label{sec:ratios}
 
 Two lines in one spectrum share the flux calibration, so their ratio is free of it.
 
-\emph{Not dust.} In 1,274 quasars \mgii/\hb\ changes by $-0.41 \pm 0.04$ dex per dex of continuum; obscuration by dust with a standard extinction curve predicts $+0.72$. The Balmer decrement does not change with the continuum ($+0.03 \pm 0.05$ in 817 quasars; dust predicts $-0.31$). \todo{Compare with the sequence of line fading reported from DESI, arXiv:2511.15275, and the \mgii/\ha\ test of arXiv:2511.07532; see also \citealt{Green2022}.}
+\emph{Not dust.} In 1,234 quasars \mgii/\hb\ changes by $-0.35 \pm 0.03$ dex per dex of continuum; obscuration by dust with a standard extinction curve predicts $+0.72$. \todo{Compare with the sequence of line fading reported from DESI, arXiv:2511.15275, and the \mgii/\ha\ test of arXiv:2511.07532; see also \citealt{Green2022}.}
 
-\emph{The tail is real.} Of the 59 factor-of-two \hb\ changes in the lowest Eddington quarter, 46 are confirmed in \hb/\oiii; in the other three quarters together, 18 of 41.
+\emph{The Balmer decrement does not decide.} \ha/\hb\ changes by $-0.07 \pm 0.02$ in 885 quasars; dust predicts $-0.31$. The sign matches dust but the size is a fifth of it, and a weaker response of \ha\ than \hb\ gives the same sign.
 
-\emph{Regression to the mean.} Quasars with weak broad \hb\ for their \oiii\ brighten afterwards at 3.4\,$\mu$m and those with strong \hb\ fade ($\rho = -0.12$, $p = 6\times10^{-7}$, 1,591 quasars). The effect is small but the two measurements are independent (Figure~\ref{fig:ratios}).
+\emph{Regression to the mean.} Quasars with weak broad \hb\ for their \oiii\ brighten afterwards at 3.4\,$\mu$m and those with strong \hb\ fade ($\rho = -0.08$, $p = 6\times10^{-4}$, 1,617 quasars). The effect is small but the two measurements are independent (Figure~\ref{fig:ratios}).
 
 \begin{figure*}
 \centering
 \includegraphics[width=\textwidth]{figures/fig3_line_ratios.png}
-\caption{Left: change in \mgii/\hb\ against continuum change, with the dust prediction. Centre: factor-of-two \hb\ changes and those confirmed in \hb/\oiii, by Eddington ratio. Right: later 3.4\,$\mu$m change against first-epoch \hb/\oiii. \todo{caption} \label{fig:ratios}}
+\caption{Left: change in \mgii/\hb\ against continuum change, with the dust prediction. Centre: change in \ha/\hb\ against continuum change, with the dust prediction. Right: later 3.4\,$\mu$m change against first-epoch \hb/\oiii. \todo{caption} \label{fig:ratios}}
 \end{figure*}
 
 \section{The Palomar sample} \label{sec:palomar}
@@ -190,7 +192,7 @@ Two lines in one spectrum share the flux calibration, so their ratio is free of 
 
 The 3.4\,$\mu$m change between the archival and Palomar epochs (NEOWISE, then SPHEREx) is independent of the Palomar flux calibration. The flux-scaled Palomar continuum change correlates with it ($\rho = 0.50$, $p = 0.001$, 42 objects); without the flux scale it does not ($\rho = 0.03$). \hb\ flux follows as well ($\rho = 0.58$, $p = 0.01$, 19 pairs). Line-to-continuum contrast shows no relation, because line and continuum move together (Figure~\ref{fig:dust}).
 
-\hb\ flux changes by 0.74 (0.59--0.88) of the continuum change and \mgii\ by 0.30 (0.13--0.52), the same as ordinary quasars (\hb\ $0.71 \pm 0.04$) (Figure~\ref{fig:response}).
+\hb\ flux changes by 0.74 (0.59--0.88) of the continuum change and \mgii\ by 0.30 (0.13--0.52), the same as ordinary quasars measured the same way (\hb\ $0.72 \pm 0.02$). With both axes taken relative to \oiii, which needs no flux scale, the two samples again agree ($0.58 \pm 0.12$ against $0.55 \pm 0.02$). The cleanest estimate, \hb/\oiii\ against the ZTF change between the two epochs, gives $0.72 \pm 0.10$ for 106 ordinary quasars; too few Palomar pairs have ZTF at both epochs to repeat it (Figure~\ref{fig:response}).
 
 \begin{figure*}
 \centering
@@ -224,9 +226,9 @@ The objects that are rising or fading have a median Eddington ratio of 6\% again
 
 \section{The lines follow the continuum after a delay} \label{sec:delay}
 
-With two spectra per quasar and the ZTF light curve before the second one, the \hb\ flux change is best explained by the continuum averaged over a past window, not the continuum at the time of the spectrum. The preferred delay is 45 days (68\% range 30--60) for the 419 quasars below $L_{5100} = 10^{44.5}$\,erg\,s$^{-1}$ and 250 days (130--250) for the 653 above. No bootstrap resample prefers zero delay in either group. The radius--luminosity relation \citep{Bentz2013} predicts 43 and 88 days (Figure~\ref{fig:delay}).
+With two spectra per quasar and the ZTF light curve before the second one, the change in broad \hb/\oiii\ is best explained by the continuum averaged over a past window, not the continuum at the time of the spectrum. The preferred delay is 30 days (68\% range 30--45) for the 403 quasars below $L_{5100} = 10^{44.5}$\,erg\,s$^{-1}$ and 60 days (45--130) for the 632 above; in four luminosity bins it rises from 10 to 60, 90 and 130 days. No bootstrap resample prefers zero delay in either half. The radius--luminosity relation \citep{Bentz2013} predicts 43 and 88 days (Figure~\ref{fig:delay}).
 
-\todo{Open: the high-luminosity delay is longer than predicted; simulations return 180 days or more by chance in 8--15\% of runs, so this is not yet a detection of a discrepancy. Nearest precedent: stacked reverberation mapping feasibility study, arXiv:2607.21869.}
+\todo{Open: the measured delays are about 0.7 of the predicted ones; the simulations need repeating for the direct measurement before that offset means anything. Nearest precedent: stacked reverberation mapping feasibility study, arXiv:2607.21869.}
 
 \begin{figure*}
 \centering
@@ -238,7 +240,7 @@ With two spectra per quasar and the ZTF light curve before the second one, the \
 
 \todo{To be written. Points:}
 \begin{itemize}
-\item \emph{Tail, not class.} The frequency of large changes follows from the width of the ordinary distribution and its dependence on Eddington ratio, and quasars regress toward the level their narrow lines remember.
+\item \emph{Mostly a tail.} The frequency of large changes follows from the width of the ordinary distribution and its dependence on Eddington ratio, and quasars regress toward the level their narrow lines remember. The lowest Eddington quarter holds a small excess of extreme changes beyond that, with turn-ons as common as turn-offs.
 \item \emph{Not obscuration.} \mgii/\hb\ moves opposite to the dust prediction, and the hot dust emission follows the continuum.
 \item \emph{One driver, several clocks.} Continuum first; \hb\ after weeks to months, scaling with luminosity; hot dust after months to a year; \mgii\ weakly and slowly.
 \item \emph{Selection.} Manifold position and WISE fading do not pick out a different response. Eddington ratio of a few percent is the property that raises the yield.
