@@ -118,12 +118,25 @@ SPHEREx, 2025--2026 & 92 & 3--4 infrared spectra per object around the Palomar e
 
 \section{Measurements} \label{sec:measurements}
 
-\todo{Outline to be agreed. Items so far:}
+% OUTLINE agreed 2026-12-15.
+
+\todo{Outline:}
 \begin{itemize}
-\item Line fluxes and continuum: SDSS pipeline values for the reference sample, our own fits for Palomar. \todo{Check: refit the reference spectra with our code, or show the two methods agree on a subset.}
-\item Black hole masses and Eddington ratios, and their source; 20 Palomar objects have none yet.
-\item \todo{Check: the Eddington ratio is measured at the first epoch from the same luminosity that enters the change. Test with the two-epoch mean luminosity or an [O III]-based luminosity before Section~\ref{sec:tail} is final.}
+\item \textbf{Line and continuum fitting.} The model (power law, iron template, broad and narrow components), which lines, and how errors are estimated. SDSS pipeline values for the reference sample, our own fits for Palomar. \todo{Check: refit the reference spectra with our code, or show the two methods agree on a subset.}
+\item \textbf{Line changes between epochs.} How a change is defined in dex, how the Palomar flux scale enters, and which pairs are dropped.
+\item \textbf{Synthetic photometry from the spectra.} The $r$-band brightness of each spectrum, used to tie the spectra to the ZTF scale; the delay result and the continuum changes in the reference sample depend on it.
+\item \textbf{Response slope.} How line flux scales with continuum, from a fit that allows for errors on both axes.
+\item \textbf{Line ratios.} \mgii/\hb, \ha/\hb\ and \hb/\oiii; the \oiii\ flux itself as a calibration check; the dust prediction each ratio is compared with and the extinction curve assumed.
+\item \textbf{\hb/\oiii\ relative to similar quasars.} The residual at fixed luminosity and Eddington ratio, used for the regression-to-the-mean result.
+\item \textbf{Black hole masses and Eddington ratios.} Source catalogue for the reference sample; how the Palomar objects without one get theirs (20 have none yet). \todo{Check: the Eddington ratio is measured at the first epoch from the same luminosity that enters the change. Test with the two-epoch mean luminosity or an [O III]-based luminosity before Section~\ref{sec:tail} is final.}
+\item \textbf{Variability measures.} The structure function and the timescale and amplitude fit from ZTF.
+\item \textbf{Infrared change and infrared state.} The 3.4\,$\mu$m change over a spectral interval from NEOWISE and SPHEREx; the rule that labels an object steady, rising or fading; the split into rest 1\,$\mu$m and rest 2--4\,$\mu$m bands.
+\item \textbf{Selection quantities.} Manifold score, W1 fade and W1 amplitude.
 \end{itemize}
+
+% Mention briefly or leave out: SPHEREx H-alpha fluxes (0.22 dex scatter against Palomar, no result yet);
+% line-to-continuum contrast (one sentence); host-light sensitivity (caveats); slit angles (caption).
+% The delay method and its simulations are described in the delay section, not here.
 
 \section{Mass sets the clock, Eddington ratio sets the swing} \label{sec:scalings}
 
