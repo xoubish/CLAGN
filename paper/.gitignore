@@ -1,0 +1,12 @@
+# figure PDFs are part of the paper (the repository ignores *.pdf elsewhere)
+!figures/*.pdf
+# LaTeX build products
+*.aux
+*.bbl
+*.blg
+*.log
+*.out
+*.fls
+*.fdb_latexmk
+*.synctex.gz
+main.pdf
