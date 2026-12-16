@@ -29,10 +29,31 @@ We combine new Palomar/NGPS spectra of 95 quasars selected as changing-look cand
 
 \section{Introduction} \label{sec:intro}
 
-\todo{To be written. Outline:}
-A quasar is called ``changing-look'' when its broad lines appear or disappear between two spectra. We argue these are not a separate kind of event: they are the far end of ordinary quasar variability.
+% OUTLINE agreed 2026-12-15. Each item becomes one or two paragraphs.
+% References in red are from memory and must be checked against ADS before they get a \cite.
 
-\todo{Prior work to place this against:} extreme-variability and changing-look quasars have been argued not to be a distinct population \citep{Rumbaugh2018, Ren2022, Ren2024}; large spectroscopic searches find turn-on and turn-off events equally common and a turnover near 1\% of Eddington \citep{Zeltyn2024, Guo2025}; candidates have been selected from optical and mid-infrared variability \citep{MacLeod2019, Graham2020}. What we add is the rate of large \hb\ changes against Eddington ratio in a sample not selected for variability, and that it widens by the same factor as the continuum amplitude. The targets were selected from the WISE variability manifold of \citet{Hemmati2026}.
+\todo{Outline, in order:}
+\begin{enumerate}
+\item \textbf{What ``changing-look'' means.} A quasar is called changing-look when its broad lines appear or disappear between two spectra. The open question: a separate kind of event, or ordinary variability taken far.
+
+\item \textbf{The literature on changing-look AGN and variability.}
+  \begin{enumerate}
+  \item \emph{Discovery and definition.} First changing-look quasar and early searches in repeat SDSS spectra \todo{LaMassa 2015; Ruan 2016; Runnoe 2016; MacLeod 2016}. Reviews separating changing-obscuration from changing-state events \todo{Ricci \& Trakhtenbrot 2023; Komossa et al.\ 2026}.
+  \item \emph{It is not dust.} The mid-infrared follows the optical with a delay, which obscuration cannot do \todo{Sheng 2017; Stern 2018}. Timescale and line-ratio arguments against a crossing cloud \citep[][\todo{LaMassa 2015; Runnoe 2016}]{Green2022}. Our \mgii/\hb\ result tests this view in a new way.
+  \item \emph{It is a change of accretion state.} The changes are too fast for a standard disc \todo{Lawrence 2018}, prompting models of state transitions and disc instabilities \todo{Noda \& Done 2018; Dexter \& Begelman 2019; Kaaz et al.\ 2025, arXiv:2511.09626}. Changing-look objects sit at low Eddington ratio, with a critical value near 1\% \citep[][\todo{Wang 2024, arXiv:2402.18131}]{MacLeod2019, Guo2025}. This view implies a threshold: the alternative the tail must be tested against.
+  \item \emph{It is the tail of ordinary variability.} Extreme-variability quasars have lower Eddington ratios and are not a distinct population \citep{Rumbaugh2018}. Most changing-look quasars are a biased subset of normal quasars with large continuum changes \citep{Ren2022, Ren2024}; \citet{Graham2020} say the same for most of the CRTS changing-state sample. Their ZTF variability looks the same in the bright and faint states \todo{Yang 2025, arXiv:2511.10217}. This is the view we take; what we add is the measured rate.
+  \item \emph{What large surveys now count.} SDSS-V: 0.4\% of re-observed AGN, two thirds dimming \citep{Zeltyn2024}. DESI: 1.1\% of 49,633 pairs, turn-on and turn-off equal \citep{Guo2025}. Both select changed objects first and then describe them. Neither gives the rate against Eddington ratio for an unselected sample: the gap.
+  \item \emph{How candidates are found.} Optical amplitude, mid-infrared change and light-curve classifiers, with yields from 20\% to 80\% \citep[][\todo{Sheng 2020, arXiv:1905.02904; L\'opez-Navas 2023, arXiv:2306.13808; Yang 2025, arXiv:2408.16183}]{MacLeod2019}. Leads into the manifold paper.
+  \end{enumerate}
+
+\item \textbf{The manifold paper.} \citet{Hemmati2026} found that known changing-look AGN cluster in a region of the manifold built from WISE light curves. The question it raised, posed here and answered in the discussion: is the cluster a distinct class, or the part of ordinary variability space where changes are largest?
+
+\item \textbf{Why Palomar, and the data we got.} Candidates selected from that region, with an archival spectrum and no known change; new Palomar/NGPS spectra of 95 objects on three nights in 2026 to see how many had changed and how; SPHEREx spectrophotometry around the same epoch.
+
+\item \textbf{Why a single-band manifold separates these objects and a combined one is harder.} Posed as a question. If large changes are the tail of ordinary variability, clustering on a light-curve manifold is expected. The continuum, the broad lines and the dust each respond on their own clock; a single band sees one clock, while combining optical, lines and infrared mixes signals that are out of step. Sets up Section~\ref{sec:delay}.
+
+\item \textbf{What this paper does.} Three data sets (ordinary quasars with light curves, ordinary quasars with two spectra, the 95 selected objects), and the section plan.
+\end{enumerate}
 
 \section{Data} \label{sec:data}
 
