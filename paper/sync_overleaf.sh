@@ -1,9 +1,10 @@
 #!/bin/sh
 # Sync this folder (paper/) with the Overleaf project, without sending the rest of the repository.
 #
-#   paper/sync_overleaf.sh pull   bring Overleaf edits into paper/ (a merge commit in this repository)
-#   paper/sync_overleaf.sh push   send the committed state of paper/ to Overleaf
+#   sh paper/sync_overleaf.sh pull  bring Overleaf edits into paper/ (a merge commit in this repository)
+#   sh paper/sync_overleaf.sh push  send the committed state of paper/ to Overleaf
 #
+# Run it with sh: Overleaf drops the executable bit.
 # Commit your changes to paper/ before either command. Push refuses to run if Overleaf has
 # edits that have not been pulled yet, so nothing written on Overleaf is overwritten.
 set -e
