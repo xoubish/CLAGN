@@ -57,7 +57,42 @@ We combine new Palomar/NGPS spectra of 95 quasars selected as changing-look cand
 
 \section{Data} \label{sec:data}
 
-\todo{To be written from notebooks 08, 09, 11, 13, 14 and 16.} Table~\ref{tab:data} lists the data sets.
+% OUTLINE agreed 2026-12-15. Section order: the Palomar sample first, then the reference samples.
+
+\todo{Outline:}
+
+\subsection{The Palomar sample} \label{sec:sample}
+\begin{itemize}
+\item How the 95 objects were selected, stated as it happened: manifold-selected candidates, literature candidates, repeat transitioners, controls, and objects added during the nights.
+\item A table of how many objects fall in each selection group.
+\item The sample is several groups picked for different reasons, not one clean selection; say so.
+\end{itemize}
+
+\subsection{Palomar observations and reduction} \label{sec:obs}
+\begin{itemize}
+\item NGPS on the Hale telescope, three nights (2026 September 23, October 26 and 27), 1.5-arcsecond slit, $2\times300$\,s, bright moon, one cloudy night.
+\item Reduction and the standard stars used. Observing log table.
+\end{itemize}
+
+\subsection{The Palomar flux scale} \label{sec:fluxscale}
+\begin{itemize}
+\item Per-visit correction from two independent anchors, ZTF imaging and narrow emission lines; 77 of 100 visits have one, good to about 0.07 dex.
+\item Short here; detail in an appendix.
+\end{itemize}
+
+\subsection{Archival spectra and infrared data for the Palomar sample} \label{sec:archival}
+\begin{itemize}
+\item SDSS and DESI epochs per object (public releases only; epochs after the DR20 cutoff are dropped).
+\item NEOWISE to 2024.
+\item SPHEREx 2025--26: our own extraction from the level-2 images, and the 0.18\,mag offset that joins it to WISE. \todo{Field-star check of the offset not done.}
+\end{itemize}
+
+\subsection{Reference samples of ordinary quasars} \label{sec:reference}
+\begin{itemize}
+\item Two-epoch spectra: DR16 first epoch, DR20 second epoch, same 2-arcsecond fibres only (3-arcsecond fibre pairs give spurious line changes at low redshift), cartons not selected on variability. \todo{Re-pull from public DR20 and remeasure; counts below still use the full sample.}
+\item Light-curve sample: ZTF for about 4,000 quasars.
+\item One table saying how many objects reach each result (flux scale, dust comparison, masses), so the changing numbers are explained.
+\end{itemize}
 
 \begin{deluxetable*}{lrl}
 \tablecaption{Data sets \label{tab:data}}
@@ -73,13 +108,22 @@ SPHEREx, 2025--2026 & 92 & 3--4 infrared spectra per object around the Palomar e
 \enddata
 \end{deluxetable*}
 
-The 95 Palomar targets were chosen as changing-look candidates by manifold position, WISE fading and literature reports. Figure~\ref{fig:objects} shows one example object with every kind of data in hand. \todo{Decide which example objects appear in the paper; five are in figures/ (CLAGN\_0816, P21841, P24541, P14388, P1823).}
+\todo{Sample overview figure: redshift, luminosity and Eddington ratio of the Palomar sample against the reference sample.} Figure~\ref{fig:objects} shows one example object with every kind of data in hand. \todo{Decide which example objects appear in the paper; five are in figures/.}
 
 \begin{figure*}
 \centering
 \includegraphics[width=0.85\textwidth]{figures/object_CLAGN_0816.pdf}
 \caption{CLAGN\_0816 ($z = 0.084$), a flare and its dust echo. \emph{Top left:} SDSS colour image, 24 arcseconds across, with the footprint of each instrument. \emph{Top centre:} position in the embedding of WISE light curves used for selection. \emph{Top right:} SPHEREx spectra, one line per pass, darker for later passes. \emph{Middle:} ZTF $g$ and $r$ light curve and the 3.4\,$\mu$m light curve from NEOWISE and SPHEREx; vertical lines mark the dates of the spectra. \emph{Bottom:} every archival spectrum (purple, darker for later) and the Palomar spectrum (black), in the rest frame. \label{fig:objects}}
 \end{figure*}
+
+\section{Measurements} \label{sec:measurements}
+
+\todo{Outline to be agreed. Items so far:}
+\begin{itemize}
+\item Line fluxes and continuum: SDSS pipeline values for the reference sample, our own fits for Palomar. \todo{Check: refit the reference spectra with our code, or show the two methods agree on a subset.}
+\item Black hole masses and Eddington ratios, and their source; 20 Palomar objects have none yet.
+\item \todo{Check: the Eddington ratio is measured at the first epoch from the same luminosity that enters the change. Test with the two-epoch mean luminosity or an [O III]-based luminosity before Section~\ref{sec:tail} is final.}
+\end{itemize}
 
 \section{Mass sets the clock, Eddington ratio sets the swing} \label{sec:scalings}
 
