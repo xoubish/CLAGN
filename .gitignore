@@ -116,3 +116,8 @@ finders/*_v2/
 /observing/*
 !/observing/README.md
 /oct27_data/
+
+# ---- manifold rebuild and SDSS x DESI pair products (2026-12-16/18): multi-GB distance matrices, models, download chunks; regenerable from paper2_analysis/ ----
+data/manifold_grid_*/
+data/manifold_quasar_*/
+data/sdss_desi_*/
